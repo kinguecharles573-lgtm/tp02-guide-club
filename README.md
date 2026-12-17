@@ -1,1 +1,2 @@
-Impossible d'initialiser le p‚riph‚rique PRN
+# Guide du club
+Le club se rÃ©unit chaque mercredi.
